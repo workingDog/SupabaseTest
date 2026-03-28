@@ -18,13 +18,12 @@ final class SupabaseManager {
             self.supabase = SupabaseClient(supabaseURL: URL(string: dburl)!, supabaseKey: dbkey)
         } else {
             self.supabase = SupabaseClient(supabaseURL: URL(string: "")!, supabaseKey: "")
+            // setSupabaseSecrets()
             fatalError("SupabaseClient fail to init")
         }
-        
-//        self.supabase = SupabaseClient(supabaseURL: URL(string: "https://xxx.supabase.co")!, supabaseKey: "sb_xxx")
-//        setSupabaseSecrets()
     }
     
+    // for testing, do this only once with the real data, then remove
     func setSupabaseSecrets() {
         do {
             try KeychainInterface.savePassword(
