@@ -6,13 +6,35 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		C7601EB32F70F0990032973C /* Auth in Frameworks */ = {isa = PBXBuildFile; productRef = C7601EB22F70F0990032973C /* Auth */; };
+		C7601EB52F70F0990032973C /* Functions in Frameworks */ = {isa = PBXBuildFile; productRef = C7601EB42F70F0990032973C /* Functions */; };
+		C7601EB72F70F0990032973C /* PostgREST in Frameworks */ = {isa = PBXBuildFile; productRef = C7601EB62F70F0990032973C /* PostgREST */; };
+		C7601EB92F70F0990032973C /* Realtime in Frameworks */ = {isa = PBXBuildFile; productRef = C7601EB82F70F0990032973C /* Realtime */; };
+		C7601EBB2F70F0990032973C /* Storage in Frameworks */ = {isa = PBXBuildFile; productRef = C7601EBA2F70F0990032973C /* Storage */; };
+		C7601EBD2F70F0990032973C /* Supabase in Frameworks */ = {isa = PBXBuildFile; productRef = C7601EBC2F70F0990032973C /* Supabase */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXFileReference section */
 		C731DF852F70EBEF00DC6A50 /* ManageUsers.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = ManageUsers.app; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		C7ADD4BC2F70F5CC00EBE805 /* Exceptions for "ManageUsers" folder in "ManageUsers" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = C731DF842F70EBEF00DC6A50 /* ManageUsers */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
 /* Begin PBXFileSystemSynchronizedRootGroup section */
 		C731DF872F70EBEF00DC6A50 /* ManageUsers */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				C7ADD4BC2F70F5CC00EBE805 /* Exceptions for "ManageUsers" folder in "ManageUsers" target */,
+			);
 			path = ManageUsers;
 			sourceTree = "<group>";
 		};
@@ -23,6 +45,12 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				C7601EB72F70F0990032973C /* PostgREST in Frameworks */,
+				C7601EB52F70F0990032973C /* Functions in Frameworks */,
+				C7601EBD2F70F0990032973C /* Supabase in Frameworks */,
+				C7601EB32F70F0990032973C /* Auth in Frameworks */,
+				C7601EBB2F70F0990032973C /* Storage in Frameworks */,
+				C7601EB92F70F0990032973C /* Realtime in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -33,6 +61,7 @@
 			isa = PBXGroup;
 			children = (
 				C731DF872F70EBEF00DC6A50 /* ManageUsers */,
+				C7601EB12F70F0990032973C /* Frameworks */,
 				C731DF862F70EBEF00DC6A50 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -43,6 +72,13 @@
 				C731DF852F70EBEF00DC6A50 /* ManageUsers.app */,
 			);
 			name = Products;
+			sourceTree = "<group>";
+		};
+		C7601EB12F70F0990032973C /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Frameworks;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -65,6 +101,12 @@
 			);
 			name = ManageUsers;
 			packageProductDependencies = (
+				C7601EB22F70F0990032973C /* Auth */,
+				C7601EB42F70F0990032973C /* Functions */,
+				C7601EB62F70F0990032973C /* PostgREST */,
+				C7601EB82F70F0990032973C /* Realtime */,
+				C7601EBA2F70F0990032973C /* Storage */,
+				C7601EBC2F70F0990032973C /* Supabase */,
 			);
 			productName = ManageUsers;
 			productReference = C731DF852F70EBEF00DC6A50 /* ManageUsers.app */;
@@ -94,6 +136,9 @@
 			);
 			mainGroup = C731DF7C2F70EBEF00DC6A50;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				C731DFAC2F70EE4D00DC6A50 /* XCRemoteSwiftPackageReference "supabase-swift" */,
+			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = C731DF862F70EBEF00DC6A50 /* Products */;
 			projectDirPath = "";
@@ -254,6 +299,7 @@
 				ENABLE_PREVIEWS = YES;
 				ENABLE_USER_SELECTED_FILES = readonly;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = ManageUsers/Info.plist;
 				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphoneos*]" = YES;
 				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphonesimulator*]" = YES;
 				"INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents[sdk=iphoneos*]" = YES;
@@ -298,6 +344,7 @@
 				ENABLE_PREVIEWS = YES;
 				ENABLE_USER_SELECTED_FILES = readonly;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = ManageUsers/Info.plist;
 				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphoneos*]" = YES;
 				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphonesimulator*]" = YES;
 				"INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents[sdk=iphoneos*]" = YES;
@@ -351,6 +398,50 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		C731DFAC2F70EE4D00DC6A50 /* XCRemoteSwiftPackageReference "supabase-swift" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/supabase/supabase-swift.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 2.5.1;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		C7601EB22F70F0990032973C /* Auth */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = C731DFAC2F70EE4D00DC6A50 /* XCRemoteSwiftPackageReference "supabase-swift" */;
+			productName = Auth;
+		};
+		C7601EB42F70F0990032973C /* Functions */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = C731DFAC2F70EE4D00DC6A50 /* XCRemoteSwiftPackageReference "supabase-swift" */;
+			productName = Functions;
+		};
+		C7601EB62F70F0990032973C /* PostgREST */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = C731DFAC2F70EE4D00DC6A50 /* XCRemoteSwiftPackageReference "supabase-swift" */;
+			productName = PostgREST;
+		};
+		C7601EB82F70F0990032973C /* Realtime */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = C731DFAC2F70EE4D00DC6A50 /* XCRemoteSwiftPackageReference "supabase-swift" */;
+			productName = Realtime;
+		};
+		C7601EBA2F70F0990032973C /* Storage */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = C731DFAC2F70EE4D00DC6A50 /* XCRemoteSwiftPackageReference "supabase-swift" */;
+			productName = Storage;
+		};
+		C7601EBC2F70F0990032973C /* Supabase */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = C731DFAC2F70EE4D00DC6A50 /* XCRemoteSwiftPackageReference "supabase-swift" */;
+			productName = Supabase;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = C731DF7D2F70EBEF00DC6A50 /* Project object */;
 }
