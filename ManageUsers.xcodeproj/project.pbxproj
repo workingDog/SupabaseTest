@@ -13,10 +13,12 @@
 		C7601EB92F70F0990032973C /* Realtime in Frameworks */ = {isa = PBXBuildFile; productRef = C7601EB82F70F0990032973C /* Realtime */; };
 		C7601EBB2F70F0990032973C /* Storage in Frameworks */ = {isa = PBXBuildFile; productRef = C7601EBA2F70F0990032973C /* Storage */; };
 		C7601EBD2F70F0990032973C /* Supabase in Frameworks */ = {isa = PBXBuildFile; productRef = C7601EBC2F70F0990032973C /* Supabase */; };
+		C784FCB02F78960100EA0C84 /* README.md in Resources */ = {isa = PBXBuildFile; fileRef = C784FCAF2F78960100EA0C84 /* README.md */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
 		C731DF852F70EBEF00DC6A50 /* ManageUsers.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = ManageUsers.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		C784FCAF2F78960100EA0C84 /* README.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = README.md; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
@@ -60,6 +62,7 @@
 		C731DF7C2F70EBEF00DC6A50 = {
 			isa = PBXGroup;
 			children = (
+				C784FCAF2F78960100EA0C84 /* README.md */,
 				C731DF872F70EBEF00DC6A50 /* ManageUsers */,
 				C7601EB12F70F0990032973C /* Frameworks */,
 				C731DF862F70EBEF00DC6A50 /* Products */,
@@ -154,6 +157,7 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				C784FCB02F78960100EA0C84 /* README.md in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};

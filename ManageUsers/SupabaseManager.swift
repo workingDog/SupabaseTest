@@ -27,10 +27,10 @@ final class SupabaseManager {
     func setSupabaseSecrets() {
         do {
             try KeychainInterface.savePassword(
-                password:  "https://xxx.supabase.co",
+                password: "https://xxx.supabase.co",
                 account: "ringow.supabase.supabaseURL")
             try KeychainInterface.savePassword(
-                password:  "sb_xxx",
+                password: "sb_xxx",
                 account: "ringow.supabase.supabaseKey")
             
             print("done Keychain")
