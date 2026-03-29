@@ -13,5 +13,7 @@ if I upgrade to Pro and pay money they will unpause it. Seems to be a bit of a c
 See:
 
 [Swift Client Library](https://supabase.com/docs/reference/swift/introduction)
+
 [Example](https://github.com/supabase/supabase/tree/master/examples/user-management/swift-user-management)
+
 [Build a User Management App with Swift and SwiftUI](https://supabase.com/docs/guides/getting-started/tutorials/with-swift)
