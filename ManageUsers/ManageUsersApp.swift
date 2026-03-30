@@ -8,16 +8,6 @@
 import SwiftUI
 
 
-/*
- https://github.com/supabase/supabase/tree/master/examples/user-management/swift-user-management
- 
- https://github.com/supabase/supabase/tree/master/examples/user-management/swift-user-management
- 
- https://supabase.com/docs/reference/swift/select
- 
- 
- */
-
 @main
 struct ManageUsersApp: App {
     @State private var dbManager = SupabaseManager()

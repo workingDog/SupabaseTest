@@ -8,6 +8,7 @@ import PhotosUI
 import Supabase
 import SwiftUI
 
+
 struct ProfileView: View {
   @Environment(SupabaseManager.self) private var dbManager
     
@@ -38,34 +39,39 @@ struct ProfileView: View {
             Spacer()
 
             PhotosPicker(selection: $imageSelection, matching: .images) {
-              Image(systemName: "pencil.circle.fill")
+              Image(systemName: "photo.circle")
                 .symbolRenderingMode(.multicolor)
-                .font(.system(size: 30))
+                .font(.system(size: 40))
                 .foregroundColor(.accentColor)
             }
           }
         }
 
-        Section {
-          TextField("Username", text: $username)
-            .textContentType(.username)
-          #if os(iOS)
-            .textInputAutocapitalization(.never)
-          #endif
-          TextField("Full name", text: $fullName)
-            .textContentType(.name)
-          TextField("Website", text: $website)
-            .textContentType(.URL)
-          #if os(iOS)
-            .textInputAutocapitalization(.never)
-          #endif
-        }
+          Section {
+              TextField("Username: ", text: $username)
+                  .textContentType(.username)
+#if os(iOS)
+                  .textInputAutocapitalization(.never)
+#endif
+              
+              TextField("Full name: ", text: $fullName)
+                  .textContentType(.name)
+#if os(iOS)
+                  .textInputAutocapitalization(.never)
+#endif
+              
+              TextField("Website: ", text: $website)
+                  .textContentType(.URL)
+#if os(iOS)
+                  .textInputAutocapitalization(.never)
+#endif
+          }
 
         Section {
           Button("Update profile") {
             updateProfileButtonTapped()
           }
-          .bold()
+          .buttonStyle(.borderedProminent)
 
           if isLoading {
             ProgressView()
@@ -78,9 +84,10 @@ struct ProfileView: View {
           ToolbarItem {
               Button("Sign out", role: .destructive) {
                   Task {
-                      try? await dbManager.supabase.auth.signOut()
+                      await dbManager.signOut()
                   }
               }
+              .buttonStyle(.borderedProminent)
           }
       }
       .onChange(of: imageSelection) { _, newValue in
@@ -176,4 +183,3 @@ struct ProfileView: View {
     return filePath
   }
 }
-

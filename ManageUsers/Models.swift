@@ -6,6 +6,7 @@
 //
 import Foundation
 
+
 struct Profile: Codable {
   let username: String?
   let fullName: String?

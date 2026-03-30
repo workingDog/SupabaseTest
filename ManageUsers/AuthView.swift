@@ -7,6 +7,7 @@
 import Supabase
 import SwiftUI
 
+
 struct AuthView: View {
   @Environment(SupabaseManager.self) private var dbManager
     
@@ -29,6 +30,7 @@ struct AuthView: View {
         Button("Sign in") {
           signInButtonTapped()
         }
+        .buttonStyle(.borderedProminent)
 
         if isLoading {
           ProgressView()
@@ -62,10 +64,14 @@ struct AuthView: View {
       defer { isLoading = false }
 
       do {
-          try await dbManager.supabase.auth.signInWithOTP(
-          email: email,
-          redirectTo: URL(string: "io.supabase.user-management://login-callback")
-        )
+          
+          try await dbManager.supabase.auth.signInWithOTP(email: email)
+          
+//          try await dbManager.supabase.auth.signInWithOTP(
+//          email: email,
+//          redirectTo: URL(string: "io.supabase.user-management://login-callback")
+//        )
+          
         result = .success(())
       } catch {
         result = .failure(error)
@@ -73,4 +79,3 @@ struct AuthView: View {
     }
   }
 }
-
